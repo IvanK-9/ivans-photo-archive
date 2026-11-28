@@ -1,0 +1,49 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Caches & environments
+.venv/
+venv/
+ENV/
+.env
+
+# Raw photo & video files (Never commit media)
+*.jpg
+*.jpeg
+*.JPG
+*.JPEG
+*.png
+*.PNG
+*.cr2
+*.CR2
+*.arw
+*.ARW
+*.nef
+*.NEF
+*.dng
+*.DNG
+*.mp4
+*.MP4
+*.mov
+*.MOV
+
+# Large inventory dumps & binary databases
+*.csv
+*.db
+*.sqlite
+*.sqlite3
+*.tmp
+*.log
+
+# Lightroom catalogs and caches
+*.lrcat
+*.lrdata
+*.lrprev
+*.lrmprev
+
+# OS junk
+desktop.ini
+Thumbs.db
+.DS_Store
